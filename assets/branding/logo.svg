@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="AiArtRevolutions app logo">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#0b0320" />
+  <g>
+    <circle cx="256" cy="188" r="140" fill="#4B0082" filter="url(#glow)"/>
+    <circle cx="256" cy="188" r="96" fill="#39FF14" opacity="0.08"/>
+  </g>
+  <text x="256" y="380" font-family="Inter, sans-serif" font-weight="700" font-size="56" fill="#FFFFFF" text-anchor="middle">AiArt</text>
+</svg>
